@@ -1,4 +1,4 @@
-# Ishika Rathod - Developer Portfolio 📖✨
+Ishika Rathod - Developer Portfolio 📖✨
 
 > An interactive desk-style 3D book portfolio showcasing my background as an aspiring Java Developer, skills, projects, academic records, and certifications.
 
