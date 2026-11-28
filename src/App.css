@@ -137,3 +137,37 @@
   transform: translateY(-1px);
   background: color-mix(in srgb, var(--df-blush-deep) 85%, #000);
 }
+
+/* Compact pages (experience, skills, projects) so longer content fits the book page */
+.df-compact {
+  gap: 0.45rem;
+}
+
+.df-compact .df-hello {
+  font-size: clamp(1.7rem, 11cqw, 2.4rem);
+}
+
+.df-compact .df-card-title {
+  font-size: 1.2rem;
+  margin: 0 0 0.15rem;
+}
+
+.df-compact .df-tags {
+  gap: 0.28rem;
+}
+
+.df-compact .df-tag {
+  font-size: 0.72rem;
+  padding: 0.16rem 0.55rem;
+}
+
+.df-compact .df-proj-desc {
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+/* About page bio: slightly smaller so the longer text and resume button both fit */
+.df-compact .df-about-bio {
+  font-size: 0.82rem;
+  line-height: 1.42;
+}

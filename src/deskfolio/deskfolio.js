@@ -2160,7 +2160,7 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
       /* @__PURE__ */ e("svg", { className: "df-cover-cursor", viewBox: "0 0 24 24", fill: "currentColor", children: /* @__PURE__ */ e("path", { d: "M4.037 4.688a.495.495 0 0 1 .651-.651l16 6.5a.5.5 0 0 1-.063.947l-6.124 1.58a2 2 0 0 0-1.438 1.435l-1.579 6.126a.5.5 0 0 1-.947.063z" }) })
     ] }),
     /* @__PURE__ */ e("p", { className: "df-cover-title", children: "Ishika Rathod" }),
-    /* @__PURE__ */ e("span", { className: "df-cover-sub", children: "Java Developer" }),
+    /* @__PURE__ */ e("span", { className: "df-cover-sub", children: "AI Quality Engineer" }),
     /* @__PURE__ */ e("span", { className: "df-cover-lines", "aria-hidden": "true" })
   ] }),
   /* @__PURE__ */ i("span", { className: "df-cover-hint", children: [
@@ -2169,7 +2169,7 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
   ] })
 ] }), G0 = [
   // spread 0 left: about me
-  /* @__PURE__ */ i("div", { className: "df-page", children: [
+  /* @__PURE__ */ i("div", { className: "df-page df-compact", children: [
     /* @__PURE__ */ e(pe, { className: "df-doodle", style: { top: 2, right: 6, width: 16, height: 16 } }),
     /* @__PURE__ */ e(De, { className: "df-doodle df-doodle--soft", style: { bottom: 118, right: 26, width: 27, height: 27, transform: "rotate(-12deg)" } }),
     /* @__PURE__ */ i("h3", { className: "df-hello", children: [
@@ -2182,26 +2182,26 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
         /* @__PURE__ */ e(ue, { className: "df-name", placeholder: "your name", initial: "Ishika Rathod" }),
         /* @__PURE__ */ i("span", { className: "df-role", children: [
           /* @__PURE__ */ e(pe, {}),
-          " Java Developer · Indore, MP"
+          " Aspiring AI Quality Engineer · Indore, MP"
         ] })
+      ] })
+    ] }),
+    /* @__PURE__ */ i("div", { children: [
+      /* @__PURE__ */ i("a", { href: "resume/Ishika_Rathodclg.pdf", target: "_blank", rel: "noreferrer", className: "df-btn-resume", style: { marginTop: "0" }, children: [
+        "📄 Download Resume"
       ] })
     ] }),
     /* @__PURE__ */ e("div", { className: "df-card", children: /* @__PURE__ */ e(
       ue,
       {
-        className: "df-edit--body",
+        className: "df-edit--body df-about-bio",
         placeholder: "a little about you…",
-        initial: "Aspiring Java Developer seeking an opportunity to contribute to the development of reliable, scalable, and high-performance applications while continuously enhancing my skills in Java and Spring Boot."
+        initial: "B.Tech CSIT undergraduate (2027) aspiring to work as an AI Quality Engineer, with hands-on experience in Java, Spring Boot, REST API testing and AWS cloud with CI/CD automation gained through a cloud internship. Eager to apply analytical problem-solving to find defects and improve the reliability of AI-powered applications."
       }
     ) }),
     /* @__PURE__ */ i("ul", { className: "df-tags df-tags--blush", style: { marginTop: "0.2rem" }, children: [
       /* @__PURE__ */ e("li", { className: "df-tag", children: "Languages: English, Hindi" }),
       /* @__PURE__ */ e("li", { className: "df-tag", children: "Location: Indore, MP" })
-    ] }),
-    /* @__PURE__ */ i("div", { style: { marginTop: "0.4rem" }, children: [
-      /* @__PURE__ */ i("a", { href: "IshikaRathod_Resume.pdf", download: "IshikaRathod_Resume.pdf", target: "_blank", className: "df-btn-resume", children: [
-        "📄 Download Resume"
-      ] })
     ] })
   ] }, "p0"),
 
@@ -2245,36 +2245,85 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
       ] })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-card", style: { marginTop: "0.4rem" }, children: [
-      /* @__PURE__ */ e("p", { style: { margin: "0", fontSize: "0.85rem", fontWeight: "700" }, children: "HSC (CBSE) 2022: 65.6% | SSC (CBSE) 2020: 80%" }),
+      /* @__PURE__ */ e("p", { style: { margin: "0", fontSize: "0.85rem", fontWeight: "700" }, children: "Class XII (CBSE) 2022: 65.6% | Class X (CBSE) 2020: 80%" }),
       /* @__PURE__ */ e("p", { style: { margin: "0.1rem 0 0", fontSize: "0.8rem", color: "var(--df-ink-soft)" }, children: "St. Joseph Senior Secondary School" })
     ] })
   ] }, "p1"),
 
-  // spread 1 left: technical skills
-  /* @__PURE__ */ i("div", { className: "df-page", children: [
-    /* @__PURE__ */ e("h3", { className: "df-hello", children: "technical skills" }),
+  // spread 1 left: experience
+  /* @__PURE__ */ i("div", { className: "df-page df-compact", children: [
+    /* @__PURE__ */ e(De, { className: "df-doodle df-doodle--soft", style: { top: 2, right: 6, width: 16, height: 16 } }),
+    /* @__PURE__ */ e("h3", { className: "df-hello", children: "experience" }),
+    /* @__PURE__ */ i("div", { className: "df-card df-card--lilac", children: [
+      /* @__PURE__ */ i("p", { className: "df-card-title", children: [
+        /* @__PURE__ */ e(pe, {}),
+        " Intern — VirtueCloud"
+      ] }),
+      /* @__PURE__ */ e("p", { style: { margin: "0", fontSize: "0.8rem", fontWeight: "700", color: "var(--df-blush-deep)" }, children: "Oct 2026 – Present" }),
+      /* @__PURE__ */ e("p", { style: { margin: "0.15rem 0 0", fontSize: "0.78rem", lineHeight: "1.4" }, children: "Cloud & DevOps internship covering AWS storage, notifications and compute, and CI/CD automation with GitHub Actions." })
+    ] }),
+    /* @__PURE__ */ e("div", { className: "df-card", children: /* @__PURE__ */ i("ul", { style: { paddingLeft: "1.05rem", margin: "0", fontSize: "0.76rem", lineHeight: "1.36" }, children: [
+      /* @__PURE__ */ e("li", { children: "Hosted static websites built with HTML and React.js on Amazon S3 using S3 static website hosting." }),
+      /* @__PURE__ */ e("li", { children: "Configured S3 Cross-Region Replication (CRR) to automatically synchronize objects between buckets across AWS regions, improving data availability." }),
+      /* @__PURE__ */ e("li", { children: "Implemented Amazon SNS notifications to send alerts for actions performed on S3 buckets." }),
+      /* @__PURE__ */ e("li", { children: "Created GitHub Actions workflows to automate CI/CD for a React application." }),
+      /* @__PURE__ */ e("li", { children: "Designed reusable GitHub Actions workflows for React apps to remove duplicate pipeline setup." }),
+      /* @__PURE__ */ e("li", { children: "Developed composite actions in an organization repository to standardize CI/CD for React web apps." }),
+      /* @__PURE__ */ e("li", { children: "Built and deployed a Maven-based Spring Boot application on AWS EC2." }),
+      /* @__PURE__ */ e("li", { children: "Created GitHub Actions workflows to automate Maven build and EC2 deployment of the Spring Boot app." }),
+      /* @__PURE__ */ e("li", { children: "Developed GitHub composite actions to reuse Maven build and EC2 deploy steps across CI/CD workflows." })
+    ] }) })
+  ] }, "pExp"),
+
+  // spread 1 right: technical skills
+  /* @__PURE__ */ i("div", { className: "df-page df-compact", children: [
+    /* @__PURE__ */ e("h3", { className: "df-hello df-hello--lilac", children: "technical skills" }),
     /* @__PURE__ */ i("div", { className: "df-card", children: [
       /* @__PURE__ */ i("p", { className: "df-card-title", children: [
         /* @__PURE__ */ e(pe, {}),
         " core engineering"
       ] }),
       /* @__PURE__ */ i("ul", { className: "df-tags", children: [
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "Java (85%)" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "OOPS (90%)" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "Spring Boot (60%)" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "DSA (50%)" })
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Java" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "OOPS" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Spring Boot" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Maven" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "REST APIs" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Swagger / OpenAPI" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "API Testing" })
       ] })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-card df-card--lilac", children: [
       /* @__PURE__ */ i("p", { className: "df-card-title", children: [
         /* @__PURE__ */ e(De, {}),
-        " tools & environment"
+        " database"
       ] }),
       /* @__PURE__ */ i("ul", { className: "df-tags df-tags--blush", children: [
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "Git & GitHub (80%)" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "REST APIs" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "MongoDB" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "React.js" })
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "MySQL" })
+      ] })
+    ] }),
+    /* @__PURE__ */ i("div", { className: "df-card", children: [
+      /* @__PURE__ */ i("p", { className: "df-card-title", children: [
+        /* @__PURE__ */ e(pe, {}),
+        " cloud (aws)"
+      ] }),
+      /* @__PURE__ */ i("ul", { className: "df-tags", children: [
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "S3 Static Hosting" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "S3 Cross-Region Replication" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "SNS" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "EC2" })
+      ] })
+    ] }),
+    /* @__PURE__ */ i("div", { className: "df-card df-card--lilac", children: [
+      /* @__PURE__ */ i("p", { className: "df-card-title", children: [
+        /* @__PURE__ */ e(De, {}),
+        " devops & ci/cd"
+      ] }),
+      /* @__PURE__ */ i("ul", { className: "df-tags df-tags--blush", children: [
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Git & GitHub" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "GitHub Actions" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Reusable Workflows" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Composite Actions" })
       ] })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-card", children: [
@@ -2283,30 +2332,66 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
         " AI & workflow"
       ] }),
       /* @__PURE__ */ i("ul", { className: "df-tags", children: [
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "ChatGPT (85%)" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "Cloud (70%)" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "Antigravity (80%)" })
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "ChatGPT" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Claude" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Google Antigravity" })
       ] })
     ] })
   ] }, "p2"),
 
-  // spread 1 right: featured projects
-  /* @__PURE__ */ i("div", { className: "df-page", children: [
+  // spread 2 left: projects — ProjectPulse
+  /* @__PURE__ */ i("div", { className: "df-page df-compact", children: [
     /* @__PURE__ */ e(pe, { className: "df-doodle df-doodle--butter", style: { bottom: 16, right: 12, width: 22, height: 22 } }),
     /* @__PURE__ */ e("h3", { className: "df-hello df-hello--lilac", children: "projects" }),
+    /* @__PURE__ */ i("div", { className: "df-proj", children: [
+      /* @__PURE__ */ i("p", { className: "df-proj-head", children: [
+        /* @__PURE__ */ e($e, { href: "https://github.com/ishikarathod26/ProjectPulse", variant: 0, children: "ProjectPulse" }),
+        /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "Full Stack" })
+      ] }),
+      /* @__PURE__ */ e("p", { style: { margin: "0.1rem 0 0.15rem", fontSize: "0.8rem", fontWeight: "700", color: "var(--df-blush-deep)", lineHeight: "1.3" }, children: "Cross-Platform Project Activity Tracking & Team Collaboration Platform" }),
+      /* @__PURE__ */ i("ul", { className: "df-tags", style: { marginTop: "0.25rem" }, children: [
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Java" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Spring Boot" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "React" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "MySQL" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "JWT" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Hyperledger Fabric" })
+      ] })
+    ] }),
+    /* @__PURE__ */ i("div", { className: "df-card df-card--lilac", style: { marginTop: "0.3rem" }, children: [
+      /* @__PURE__ */ e("p", { style: { fontSize: "0.84rem", fontWeight: "700", margin: "0 0 0.2rem" }, children: "Key Features:" }),
+      /* @__PURE__ */ i("ul", { style: { paddingLeft: "1.05rem", margin: "0", fontSize: "0.78rem", lineHeight: "1.4" }, children: [
+        /* @__PURE__ */ e("li", { children: "Developed a team collaboration and project activity tracking platform using Java Spring Boot and React to monitor project activities and support team collaboration." }),
+        /* @__PURE__ */ e("li", { children: "Implemented backend architecture using Spring Boot, Spring Security, JWT authentication, Spring Data JPA and Hibernate, with role-based access control." }),
+        /* @__PURE__ */ e("li", { children: "Designed a consent-based desktop tracking agent and SHA-256 blockchain-based activity verification using Hyperledger Fabric for tamper-evident activity logs." })
+      ] })
+    ] })
+  ] }, "p3a"),
+
+  // spread 2 right: projects — Job Portal
+  /* @__PURE__ */ i("div", { className: "df-page df-compact", children: [
+    /* @__PURE__ */ e(pe, { className: "df-doodle df-doodle--butter", style: { bottom: 16, right: 12, width: 22, height: 22 } }),
+    /* @__PURE__ */ e("h3", { className: "df-hello df-hello--lilac", children: "more projects" }),
     /* @__PURE__ */ i("div", { className: "df-proj", children: [
       /* @__PURE__ */ i("p", { className: "df-proj-head", children: [
         /* @__PURE__ */ e($e, { href: "https://github.com/ishikarathod26", variant: 0, children: "Job Portal Application" }),
         /* @__PURE__ */ e("span", { className: "df-proj-meta", children: "Full Stack" })
       ] }),
-      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "A full-stack Job Portal application built to streamline job search, recruitment workflows, and job management operations using Java Spring Boot, React.js, and MongoDB." })
+      /* @__PURE__ */ e(ue, { className: "df-edit--body df-proj-desc", placeholder: "describe it…", initial: "Full-stack Job Portal application using Java, Spring Boot and React.js to manage job data." }),
+      /* @__PURE__ */ i("ul", { className: "df-tags", style: { marginTop: "0.25rem" }, children: [
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Java" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Spring Boot" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "REST APIs" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "React.js" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Swagger / OpenAPI" })
+      ] })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-card df-card--lilac", style: { marginTop: "0.3rem" }, children: [
       /* @__PURE__ */ e("p", { style: { fontSize: "0.84rem", fontWeight: "700", margin: "0 0 0.2rem" }, children: "Key Features:" }),
-      /* @__PURE__ */ i("ul", { style: { paddingLeft: "1.1rem", margin: "0", fontSize: "0.82rem", lineHeight: "1.4" }, children: [
-        /* @__PURE__ */ e("li", { children: "Full-stack CRUD operations for job postings." }),
-        /* @__PURE__ */ e("li", { children: "Keyword-based search & pagination." }),
-        /* @__PURE__ */ e("li", { children: "MongoDB data integration & Swagger UI API docs." })
+      /* @__PURE__ */ i("ul", { style: { paddingLeft: "1.05rem", margin: "0", fontSize: "0.78rem", lineHeight: "1.4" }, children: [
+        /* @__PURE__ */ e("li", { children: "Built and tested REST API endpoints for CRUD operations on job postings, validating request and response behavior." }),
+        /* @__PURE__ */ e("li", { children: "Documented and tested REST APIs using Swagger UI (OpenAPI), verifying correct responses and error handling." }),
+        /* @__PURE__ */ e("li", { children: "Added keyword-based job search and pagination, and verified results against stored data." })
       ] })
     ] }),
     /* @__PURE__ */ i("p", { className: "df-sig", children: [
@@ -2366,7 +2451,9 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
         /* @__PURE__ */ e("li", { className: "df-tag", children: "Reading" }),
         /* @__PURE__ */ e("li", { className: "df-tag", children: "Dance" }),
         /* @__PURE__ */ e("li", { className: "df-tag", children: "Development" }),
-        /* @__PURE__ */ e("li", { className: "df-tag", children: "Problem Solving" })
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Problem Solving" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "Cloud & DevOps" }),
+        /* @__PURE__ */ e("li", { className: "df-tag", children: "API Testing" })
       ] })
     ] }),
     /* @__PURE__ */ i("div", { className: "df-card df-card--lilac", style: { marginTop: "0.4rem" }, children: [
@@ -2374,7 +2461,7 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
         /* @__PURE__ */ e(De, {}),
         " career vision"
       ] }),
-      /* @__PURE__ */ e(ue, { className: "df-edit--body", placeholder: "goals…", initial: "Mastering backend architecture, REST API design, and contributing to technology-driven enterprise solutions." })
+      /* @__PURE__ */ e(ue, { className: "df-edit--body", placeholder: "goals…", initial: "Building a career in AI quality engineering: testing and improving the reliability of AI-powered applications using Java, Spring Boot, REST API testing and cloud automation." })
     ] })
   ] }, "p6"),
 
@@ -2402,7 +2489,7 @@ const A0 = (t) => /* @__PURE__ */ e("svg", { viewBox: "0 0 24 24", fill: "curren
         "📞 +91 9516265490"
       ] }) })
     ] }),
-    /* @__PURE__ */ e("span", { className: "df-thanks-sub", style: { marginTop: "0.4rem" }, children: "built with passion & java" })
+    /* @__PURE__ */ e("span", { className: "df-thanks-sub", style: { marginTop: "0.4rem" }, children: "built with passion, java & aws" })
   ] }, "p7")
 ];
 function _t() {
